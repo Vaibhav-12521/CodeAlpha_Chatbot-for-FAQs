@@ -66,7 +66,7 @@ Here is a list of commands you can use with Alpha chatbot:
 - **Data Format**: Pipe-delimited text file storage
 
 
-#👨‍💻 Author
+# 👨‍💻 Author
 
 Developed by Vaibhav Singh ✨
 
